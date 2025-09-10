@@ -1,0 +1,24 @@
+## 📂 Estrutura de arquivos
+- `index.html` → página principal do site  
+- `style.css` → folha de estilos com um design simples  
+
+---
+
+## 🎯 Objetivo
+O projeto não tem fins comerciais, é apenas um teste público para:
+- Aprender a usar repositórios no GitHub  
+- Publicar um site estático no **GitHub Pages**  
+- Ter um exemplo básico de organização de arquivos front-end  
+
+---
+
+## 🔧 Como rodar localmente
+1. Baixe ou clone este repositório  
+2. Abra o arquivo `index.html` em qualquer navegador  
+
+Não é necessário instalar nada — é apenas HTML e CSS puro.
+
+---
+
+## 📜 Licença
+Este projeto é livre para uso e modificação.
